@@ -24,4 +24,6 @@ cd routeplanner
 mvn javafx:run
 ```
 
+**This project was developed as part of a Data Structures and Algorithms course and combines multiple classical algorithms in a complete desktop application.**
+
 
